@@ -7,3 +7,6 @@ In the list below you can find the different API versions that have been release
 
 - **2016-04-07** - Version 2.1: Adds support for Parallel Text2Picto
 - **2016-02-04** - Version 2.0
+
+## API Status
+You can easily test the last version [API status](http://al.abletoinclude.eu/status).
