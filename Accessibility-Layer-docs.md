@@ -5,11 +5,17 @@
 * **Text2Picto**: translate text to pictograms to help people with difficulties to understand natural language.
 * **Text2Speech**: converts the text to audio speech to allow people with reading difficulties.
 
-The API is now on its **version 2.1**.
 
-The **version 2.0** of the _Accessibility Layer_ has been developed using the **PHP** language and runs over an **Apache Server**. The reason of this change comes from the difficulty of some of the project partners who could not connect to the _Accessibility Layer_ because the previous version (1.0), developed in J2EE over Tomcat was listening on port 8080 and their firewall did not allow them to connect to our service.
 
-The _Accessibility Layer_ now runs over the **port 80**.
+## API versioning
+In the list below you can find the different API versions that have been released and the changes included for each one of them.
+
+- **Version 2.1** (2016-04-07): Adds support for Parallel Text2Picto
+- **Version 2.0** (2016-02-04): Developed in **PHP**. Runs over an **Apache Server** and listens on the **port 80**. _The reason of this change comes from the difficulty of some of the project partners who could not connect to our service because of their firewall was blocking connections to port 8080._
+- **Version 1.0**: Developed in **J2EE**. Runs over a **Tomcat server** and listen on **port 8080**. 
+
+## API Status
+You can easily test the last version [API status](http://al.abletoinclude.eu/status).
 
 # 2 Resources
 
