@@ -101,11 +101,11 @@ The service will return a response with an empty textSimplified and an empty aud
   "textSimplified": "",
   "pictos": [
     [
-      "http://webservices.ccl.kuleuven.be/picto/sclera//hallo-zeggen-2.png",
+      "http:\/\/webservices.ccl.kuleuven.be\/picto\/sclera\/hallo-zeggen-2.png",
       "hello"
     ],
     [
-      "http://webservices.ccl.kuleuven.be/picto/sclera//aarde-3.png",
+      "http:\/\/webservices.ccl.kuleuven.be\/picto\/sclera\/aarde-3.png",
       "world"
     ],
     "\n",
