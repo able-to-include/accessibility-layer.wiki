@@ -97,13 +97,22 @@ The service will return a response with an empty textSimplified and an empty aud
 **Response (parallel)**:
 ```json
 {
-  "input": "hello world.",
-  "output": [
-    ["http://webservices.ccl.kuleuven.be/picto/sclera//hallo-zeggen-2.png","hello"],
-    ["http://webservices.ccl.kuleuven.be/picto/sclera//aarde-3.png","world"],
+  "textInput": "Hello world",
+  "textSimplified": "",
+  "pictos": [
+    [
+      "http://webservices.ccl.kuleuven.be/picto/sclera//hallo-zeggen-2.png",
+      "hello"
+    ],
+    [
+      "http://webservices.ccl.kuleuven.be/picto/sclera//aarde-3.png",
+      "world"
+    ],
     "\n",
     "\n"
-  ]
+  ],
+  "audioSpeech": "",
+  "status": 200
 }
 ```
 
