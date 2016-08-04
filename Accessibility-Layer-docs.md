@@ -9,7 +9,7 @@
 
 ## API versioning
 In the list below you can find the different API versions that have been released and the changes included for each one of them.
-
+- **Version 2.2** (2016-08-04): Adds support for ARASAAC pictogram base (Spanish and English)
 - **Version 2.1** (2016-04-07): Adds support for Parallel Text2Picto
 - **Version 2.0** (2016-02-04): Developed in **PHP**. Runs over an **Apache Server** and listens on the **port 80**. _The reason of this change comes from the difficulty of some of the project partners who could not connect to our service because of their firewall was blocking connections to port 8080._
 - **Version 1.0**: Developed in **J2EE**. Runs over a **Tomcat server** and listen on **port 8080**. 
@@ -75,7 +75,7 @@ The service will return a response with an empty textSimplified and an empty aud
 **Parameters**:
 * text \<The input text you want to convert to pictograms\>
 * language \<dutch \| english \| spanish\>
-* type \<beta \| sclera \>
+* type \<beta \| sclera \| arasaac\> ARASAAC option is :new: from version 2.2
 * \[parallel\] \<true \| false\> :new: in version 2.1
 
 **Response**:
