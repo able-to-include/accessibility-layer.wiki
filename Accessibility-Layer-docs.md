@@ -131,13 +131,9 @@ The service will return a response with an empty textSimplified and an empty aud
 **Method**: GET
 
 **Parameters**:
-* pictos \<The list of pictogram names\>
+* pictos \<The list of pictogram names (without the extension) separated by spaces\>
 * language \<dutch \| english \| spanish\>
 * type \<beta \| sclera \>
-
-pictos=man%20drinken%20kleur-rood%20wijn
-language=english
-type=sclera
 
 **Response**:
 ```json
