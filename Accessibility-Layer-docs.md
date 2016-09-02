@@ -3,6 +3,7 @@
 [Ariadna Servicios Informáticos S.L. (ASI)](http://www.asi-soft.com) has developed a REST API to use the following accessibility services:
 * **Simplext**: provides the functionality of simplifying texts to be more understandable by readers.
 * **Text2Picto**: translate text to pictograms to help people with difficulties to understand natural language.
+* **Picto2Text**: translate from a pictogram names list to text in the indicated language.
 * **Text2Speech**: converts the text to audio speech to allow people with reading difficulties.
 
 
